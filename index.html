@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Даша Tattoo Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo-link" href="#home" aria-label="На главную">
+      <img src="./svg/дашалого.svg" alt="Логотип тату-салона" class="logo">
+    </a>
+
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О нас</a>
+      <a href="#price">Прайс</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a class="nav-button" href="#contacts">Записаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-text">
+        <p class="eyebrow">private tattoo room · sketch first</p>
+        <h1><span>Узор на</span><span>коже как</span><span>отражение</span><span>души</span></h1>
+        <p class="hero-lead">Чистые линии, личные эскизы и спокойная атмосфера. Сначала обсуждаем идею, потом переносим её на кожу.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contacts">Записаться на сеанс</a>
+          <a class="button button-ghost" href="#price">Посмотреть прайс</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="paper">
+          <span class="paper-tag">custom tattoo studio</span>
+          <div class="sketch-line wide"></div>
+          <div class="sketch-line"></div>
+          <div class="sketch-line short"></div>
+          <div class="needle-mark"></div>
+        </div>
+        <div class="note note-top">эскиз перед сеансом</div>
+        <div class="note note-bottom">walk-ins sometimes</div>
+        <span class="cross cross-a">+</span>
+        <span class="cross cross-b">+</span>
+      </div>
+    </section>
+
+    <section class="usp section" id="usp">
+      <div class="section-kicker">УТП, без громкого голоса</div>
+      <div class="usp-grid">
+        <h2>Один мастер, один эскиз, один нормальный разговор до иглы.</h2>
+        <p>Мы не продаём “пакет эмоций”. Просто делаем тату аккуратно: идея, место, размер, уход, цена. Всё проговариваем до сеанса, чтобы потом не было сюрпризов на коже и в чеке.</p>
+      </div>
+      <div class="tiny-row" aria-hidden="true">
+        <span>тонкая линия</span>
+        <span>личный эскиз</span>
+        <span>без толпы в кабинете</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-kicker">О нас</div>
+      <div class="about-copy">
+        <h2>Не конвейер. Не случайный рисунок.</h2>
+        <p>Мы делаем татуировки, которые сначала нормально обсуждаются, а не выбираются за две минуты из случайной папки. Можно прийти с готовой идеей, кривым наброском в заметках или просто с настроением — дальше разберёмся вместе.</p>
+      </div>
+
+      <div class="cards">
+        <article class="info-card tilted-left">
+          <span>01</span>
+          <h3>Индивидуальный эскиз</h3>
+          <p>Не копируем чужие работы один в один. Собираем идею под человека.</p>
+        </article>
+        <article class="info-card gold-frame">
+          <span>02</span>
+          <h3>Стерильно и спокойно</h3>
+          <p>Одноразовые расходники, чистое рабочее место и без лишней суеты.</p>
+        </article>
+        <article class="info-card white-card tilted-right">
+          <span>03</span>
+          <h3>Можно спросить всё</h3>
+          <p>Про боль, уход, размер, место и цену — лучше спросить заранее.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="why section" id="why">
+      <div class="section-kicker">Почему выбирают нас</div>
+      <div class="split">
+        <h2>Меньше пафоса. Больше внимания к коже, линиям и тому, что вы реально хотите.</h2>
+        <div class="strengths">
+          <div class="strength">
+            <b>Предварительный разбор</b>
+            <p>Смотрим референсы, честно говорим, что сработает, а что через год станет пятном.</p>
+          </div>
+          <div class="strength">
+            <b>Спокойный темп</b>
+            <p>Не торопим с выбором места и размера. Иногда пять сантиметров решают всё.</p>
+          </div>
+          <div class="strength">
+            <b>Уход после сеанса</b>
+            <p>Даём понятную памятку и остаёмся на связи, если заживление ведёт себя странно.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="price section" id="price">
+      <div class="section-kicker">Прайслист</div>
+      <div class="price-head">
+        <h2>Прайс без загадок</h2>
+        <p>Точная цена зависит от размера, места, детализации и того, насколько идея решила стать сложнее по дороге.</p>
+      </div>
+
+      <div class="price-list">
+        <div class="price-item">
+          <span>Мини-тату</span>
+          <b>от 60 $</b>
+        </div>
+        <div class="price-item featured">
+          <span>Надпись или тонкая линия</span>
+          <b>от 80 $</b>
+        </div>
+        <div class="price-item">
+          <span>Небольшой эскиз</span>
+          <b>от 120 $</b>
+        </div>
+        <div class="price-item">
+          <span>Средняя работа</span>
+          <b>от 200 $</b>
+        </div>
+        <div class="price-item">
+          <span>Сеанс 3–4 часа</span>
+          <b>от 350 $</b>
+        </div>
+        <div class="price-item">
+          <span>Коррекция</span>
+          <b>индивидуально</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="section-kicker">Отзывы</div>
+      <div class="reviews-layout">
+        <h2>Люди пишут коротко. Обычно это хороший знак.</h2>
+        <div class="review-stack">
+          <article class="review">
+            <p>“Пришла с мутной идеей из заметок. В итоге эскиз стал в три раза лучше, чем я объясняла.”</p>
+            <span>Лера · мини-тату</span>
+          </article>
+          <article class="review offset">
+            <p>“Очень спокойно. Никто не давил, всё показали, рассказали, после сеанса написали про уход.”</p>
+            <span>Миша · надпись</span>
+          </article>
+          <article class="review">
+            <p>“Линия тонкая, зажило чисто. И да, вопрос ‘а это точно сюда?’ спас мне руку.”</p>
+            <span>Аня · графика</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="repeat-usp section" id="booking">
+      <p class="scribble">tattoo note</p>
+      <h2>Если идея пока кривая — это нормально. Эскизы почти всегда начинаются криво.</h2>
+      <a class="button button-primary" href="#contacts">Обсудить тату</a>
+    </section>
+
+    <section class="subscribe section" id="subscribe">
+      <div>
+        <div class="section-kicker">Рассылка</div>
+        <h2>Иногда присылаем свободные эскизы и окна на запись.</h2>
+      </div>
+      <form class="subscribe-form">
+        <label for="email">Email</label>
+        <div>
+          <input id="email" type="email" placeholder="your@mail.com" required>
+          <button class="button button-ghost" type="submit">Подписаться</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="contacts section" id="contacts">
+      <div class="contact-copy">
+        <div class="section-kicker">Контакты</div>
+        <h2>Напишите, что хотите набить</h2>
+        <p>Можно без идеального описания. Достаточно пары слов, места на теле и примерного размера.</p>
+        <ul class="contact-list">
+          <li><span>Telegram</span><a href="https://t.me/luxe.ink.tattoo">@luxe.ink.tattoo</a></li>
+          <li><span>Instagram</span><a href="https://instagram.com/luxe.ink.tattoo">@luxe.ink.tattoo</a></li>
+          <li><span>Телефон</span><a href="tel:+375298887777">+375298887777</a></li>
+          <li><span>Адрес</span><b>г. Минск ул. Тату, 7</b></li>
+          <li><span>Время</span><b>12.00-23.00, по записи</b></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <label for="name">Имя</label>
+        <input id="name" name="name" type="text" placeholder="Как к вам обращаться" required>
+
+        <label for="phone">Telegram или телефон</label>
+        <input id="phone" name="phone" type="text" placeholder="@username или +7..." required>
+
+        <label for="idea">Идея татуировки</label>
+        <textarea id="idea" name="idea" rows="5" placeholder="Пара слов, размер, место на теле" required></textarea>
+
+        <button class="button button-primary" type="submit">Отправить</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="./svg/дашалого.svg" alt="Логотип тату-салона" class="footer-logo">
+    <div>
+      <p>Тату-салон · эскизы · линии · спокойные сеансы</p>
+      <small>Не делаем татуировки несовершеннолетним без необходимых документов.</small>
+    </div>
+    <span>© <b id="year"></b></span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
